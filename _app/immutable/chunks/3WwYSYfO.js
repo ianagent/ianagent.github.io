@@ -1,0 +1,1 @@
+import{T as e,V as t,rt as n,v as r,w as i}from"./DDzdy-Ng.js";import"./xihTtKlq.js";function a(a,o){var s=e();r(t(s),()=>o.children??n),i(a,s)}export{a as t};
