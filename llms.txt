@@ -1,6 +1,6 @@
 # Ayaan(NaYa) Tech Blog
 
-> 🚀 Developer Life History
+> 마주한 문제를 하나씩 풀며 세상을 배웁니다. 해결 과정에서 발견한 답과 새로운 질문을 기록하는 Problem Solver의 삶.
 
 한국어 개발 기록 블로그. 작성자: GiCheon Seong(Ayaan).
 원문과 게시물에 표시된 날짜를 기준으로 인용하세요. 날짜가 없는 글에는 발행일을 추정하지 마세요.
